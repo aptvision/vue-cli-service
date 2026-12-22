@@ -25,8 +25,8 @@
   "dependencies": {
     "@intervolga/optimize-cssnano-plugin": "^1.0.5",
     "@soda/friendly-errors-webpack-plugin": "^1.7.1",
-    "@vue/cli-overlay": "^3.11.0",
-    "@vue/cli-shared-utils": "^3.11.0",
+    "@vue/cli-overlay": "^5.0.0",
+    "@vue/cli-shared-utils": "^5.0.0",
     "@vue/component-compiler-utils": "^3.0.0",
     "@vue/preload-webpack-plugin": "^1.1.0",
     "@vue/web-component-wrapper": "git+https://github.com/aptvision/vue-web-component-wrapper#master",
