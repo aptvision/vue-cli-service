@@ -32,7 +32,7 @@
     "@vue/web-component-wrapper": "git+https://github.com/aptvision/vue-web-component-wrapper#master",
     "acorn": "^6.1.1",
     "acorn-walk": "^6.1.1",
-    "address": "^1.0.3",
+    "address": "^2.0.0",
     "autoprefixer": "^9.5.1",
     "browserslist": "^4.5.4",
     "cache-loader": "^2.0.1",
