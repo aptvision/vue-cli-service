@@ -64,7 +64,7 @@
     "ora": "^3.4.0",
     "portfinder": "^1.0.20",
     "postcss-loader": "^3.0.0",
-    "read-pkg": "^5.0.0",
+    "read-pkg": "^10.0.0",
     "semver": "^6.0.0",
     "slash": "^2.0.0",
     "source-map-url": "^0.4.0",
