@@ -47,7 +47,7 @@
     "current-script-polyfill": "^1.0.0",
     "debug": "^4.1.1",
     "default-gateway": "^5.0.2",
-    "dotenv": "^7.0.0",
+    "dotenv": "^18.0.0",
     "dotenv-expand": "^5.1.0",
     "escape-string-regexp": "^1.0.5",
     "file-loader": "^3.0.1",
