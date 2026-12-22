@@ -33,7 +33,7 @@
     "acorn": "^6.1.1",
     "acorn-walk": "^6.1.1",
     "address": "^1.0.3",
-    "autoprefixer": "^9.5.1",
+    "autoprefixer": "^10.0.0",
     "browserslist": "^4.5.4",
     "cache-loader": "^2.0.1",
     "case-sensitive-paths-webpack-plugin": "^2.2.0",
